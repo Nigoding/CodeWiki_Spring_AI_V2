@@ -1,0 +1,14 @@
+codewiki:
+  agent:
+    max-steps: 6
+    component-threshold: 8
+    core-component-threshold: 4
+    module-tree-filename: module_tree.json
+    overview-filename: overview.md
+    force-regenerate: false
+  llm:
+    endpoint: https://api.openai.com/v1/chat/completions
+    api-key: ''
+    model: gpt-4o-mini
+    connect-timeout-millis: 5000
+    read-timeout-millis: 60000
